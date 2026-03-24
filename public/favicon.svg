@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="#1a0a2e"/>
+  <g filter="url(#glow)">
+    <rect x="40" y="80" width="176" height="96" rx="8" fill="#2d1b4e" stroke="#ff0080" stroke-width="3"/>
+    <circle cx="60" cy="96" r="8" fill="#1a0a2e" stroke="#ff0080" stroke-width="2"/>
+    <circle cx="60" cy="128" r="8" fill="#1a0a2e" stroke="#ff0080" stroke-width="2"/>
+    <circle cx="60" cy="160" r="8" fill="#1a0a2e" stroke="#ff0080" stroke-width="2"/>
+    <line x1="85" y1="80" x2="85" y2="176" stroke="#ff0080" stroke-width="2" stroke-dasharray="4,4"/>
+    <circle cx="130" cy="128" r="28" fill="none" stroke="#ff0080" stroke-width="3"/>
+    <circle cx="130" cy="128" r="18" fill="none" stroke="#ff0080" stroke-width="2"/>
+    <circle cx="118" cy="116" r="4" fill="#ff0080"/>
+    <circle cx="142" cy="116" r="4" fill="#ff0080"/>
+    <circle cx="142" cy="140" r="4" fill="#ff0080"/>
+    <circle cx="118" cy="140" r="4" fill="#ff0080"/>
+    <rect x="165" y="105" width="35" height="8" rx="2" fill="#ff0080"/>
+    <rect x="165" y="124" width="35" height="8" rx="2" fill="#ff0080"/>
+    <rect x="165" y="143" width="25" height="8" rx="2" fill="#ff0080"/>
+  </g>
+</svg>

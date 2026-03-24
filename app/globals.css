@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 0.5rem;
+  --background: 240 10% 5%;
+  --foreground: 0 0% 95%;
+  --card: 240 10% 8%;
+  --card-foreground: 0 0% 95%;
+  --popover: 240 10% 8%;
+  --popover-foreground: 0 0% 95%;
+  --primary: 338 100% 59%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 270 80% 60%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 240 10% 15%;
+  --muted-foreground: 240 5% 65%;
+  --accent: 338 100% 59%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 240 10% 20%;
+  --input: 240 10% 20%;
+  --ring: 338 100% 59%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #06060e;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+[data-hydration-error] {
+  display: none !important;
+}
+
+@layer utilities {
+  .text-neon-glow {
+    text-shadow: 0 0 10px #ff2d7b, 0 0 20px #ff2d7b, 0 0 40px #a855f7;
+  }
+  .box-neon-glow {
+    box-shadow: 0 0 15px rgba(255, 45, 123, 0.4), 0 0 30px rgba(168, 85, 247, 0.2);
+  }
+  .box-neon-glow-strong {
+    box-shadow: 0 0 20px rgba(255, 45, 123, 0.6), 0 0 40px rgba(168, 85, 247, 0.3);
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06060e;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff2d7b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a855f7;
+}
